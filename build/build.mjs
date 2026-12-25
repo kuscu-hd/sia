@@ -196,6 +196,10 @@ function footer(L, { depth, langLinks }) {
   </div>
   <div class="container site-footer__bottom"><p>© ${YEAR} ${esc(CO.legalName)}</p></div>
 </footer>
+<a class="to-top" href="#top" aria-label="${esc(L.ui.toTop)}">
+  <svg class="to-top__ring" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="24"/><circle class="to-top__progress" cx="26" cy="26" r="24"/></svg>
+  <svg class="to-top__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+</a>
 </body>
 </html>
 `;
@@ -260,8 +264,8 @@ function homePage(L) {
   const cards = L.services.items
     .map((s, i) => {
       const img = picture({ name: s.image, alt: s.alt, sizes: "(min-width: 1000px) 384px, (min-width: 700px) 50vw, 100vw" })(r);
-      return `<li class="service-card">
-          <figure class="service-card__media">${img}<figcaption class="img-note">${esc(L.services.note)}</figcaption></figure>
+      return `<li class="service-card" data-reveal>
+          <figure class="service-card__media" data-curtain>${img}<figcaption class="img-note">${esc(L.services.note)}</figcaption></figure>
           <div class="service-card__body">
             <span class="service-card__num" aria-hidden="true">${pad(i)}.</span>
             <h3 class="service-card__title">${esc(s.title)}</h3>
@@ -271,7 +275,7 @@ function homePage(L) {
     })
     .join("\n        ");
 
-  const ask = (id, data, i) => `<article class="ask-card" id="${id}" aria-labelledby="${id}-title">
+  const ask = (id, data, i) => `<article class="ask-card" data-reveal id="${id}" aria-labelledby="${id}-title">
           <span class="ask-card__num" aria-hidden="true">${pad(i)}.</span>
           <h3 class="ask-card__title" id="${id}-title">${esc(data.title)}</h3>
           <p>${esc(data.text)}</p>
@@ -283,26 +287,28 @@ function homePage(L) {
     <div class="hero__media">${hero}</div>
     <div class="container hero__inner">
       <div class="hero__content">
-        <h1 class="hero__title" id="hero-title">${esc(L.hero.title)}</h1>
-        <p class="hero__text">${esc(L.hero.text)}</p>
-        <div class="actions actions--hero">
+        <h1 class="hero__title anim-up anim-d1" id="hero-title">${esc(L.hero.title)}</h1>
+        <p class="hero__text anim-up anim-d2">${esc(L.hero.text)}</p>
+        <div class="actions actions--hero anim-up anim-d3">
           <a class="btn btn--primary" href="#immobilie-anbieten"><span>${esc(L.hero.ctaSell)}</span>${ICON_ARROW}</a>
           <a class="btn btn--ghost" href="#gewerbeflaeche-anfragen"><span>${esc(L.hero.ctaRent)}</span>${ICON_ARROW}</a>
         </div>
       </div>
     </div>
-    <p class="hero__note img-note">${esc(L.hero.note)}</p>
+    <p class="hero__note img-note anim-fade anim-d4">${esc(L.hero.note)}</p>
+    <a class="hero__scroll anim-fade anim-d4" href="#unternehmen" aria-label="${esc(L.nav.company)}"><span></span></a>
   </section>
 
   <section class="section section--lines" id="unternehmen" aria-labelledby="unternehmen-title">
+    <span class="section-deco" aria-hidden="true" data-drift>${esc(L.company.title)}</span>
     <div class="container">
       <div class="split">
-        <h2 class="section-title" id="unternehmen-title">${esc(L.company.title)}</h2>
-        <p class="lead">${esc(L.company.text)}</p>
+        <h2 class="section-title" id="unternehmen-title" data-split>${esc(L.company.title)}</h2>
+        <p class="lead" data-reveal>${esc(L.company.text)}</p>
       </div>
       <div class="services">
-        <h2 class="section-title section-title--sm">${esc(L.services.title)}</h2>
-        <ul class="service-grid" role="list">
+        <h2 class="section-title section-title--sm" data-split>${esc(L.services.title)}</h2>
+        <ul class="service-grid" role="list" data-reveal-group>
         ${cards}
         </ul>
       </div>
@@ -310,22 +316,24 @@ function homePage(L) {
   </section>
 
   <section class="section section--off section--lines" aria-labelledby="people-title">
+    <span class="section-deco section-deco--right" aria-hidden="true" data-drift="-1">SIA</span>
     <div class="container">
       <div class="split">
-        <h2 class="section-title" id="people-title">${esc(L.people.title)}</h2>
-        <p class="lead">${esc(L.people.text)}</p>
+        <h2 class="section-title" id="people-title" data-split>${esc(L.people.title)}</h2>
+        <p class="lead" data-reveal>${esc(L.people.text)}</p>
       </div>
     </div>
   </section>
 
   <section class="section section--off section--contact" id="kontakt" aria-labelledby="kontakt-title">
+    <span class="section-deco" aria-hidden="true" data-drift>${esc(L.contact.title)}</span>
     <div class="container">
-      <h2 class="section-title" id="kontakt-title">${esc(L.contact.title)}</h2>
-      <div class="ask-grid">
+      <h2 class="section-title" id="kontakt-title" data-split>${esc(L.contact.title)}</h2>
+      <div class="ask-grid" data-reveal-group>
         ${ask("immobilie-anbieten", L.contact.sell, 0)}
         ${ask("gewerbeflaeche-anfragen", L.contact.rent, 1)}
       </div>
-      <div class="contact-block">
+      <div class="contact-block" data-reveal>
         <div>
           <h3 class="contact-block__title">${esc(L.contact.general.title)}</h3>
           <p class="contact-block__name">${esc(CO.legalName)}</p>

@@ -23,7 +23,8 @@
     "email": "E-posta",
     "back": "Ana sayfaya dön",
     "notFoundTitle": "Sayfa bulunamadı",
-    "notFoundText": "Bu sayfa mevcut değil."
+    "notFoundText": "Bu sayfa mevcut değil.",
+    "toTop": "Yukarı çık"
   },
   "nav": {
     "start": "Ana Sayfa",
@@ -87,8 +88,14 @@
     }
   },
   "legal": {
-    "imprint": { "title": "Yasal Bilgiler", "slug": "yasal-bilgiler" },
-    "privacy": { "title": "Gizlilik Politikası", "slug": "gizlilik-politikasi" },
+    "imprint": {
+      "title": "Yasal Bilgiler",
+      "slug": "yasal-bilgiler"
+    },
+    "privacy": {
+      "title": "Gizlilik Politikası",
+      "slug": "gizlilik-politikasi"
+    },
     "placeholder": "Onaylanmış metin daha sonra eklenecektir."
   }
 }

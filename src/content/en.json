@@ -24,7 +24,8 @@
     "email": "Email",
     "back": "Back to home",
     "notFoundTitle": "Page not found",
-    "notFoundText": "This page does not exist."
+    "notFoundText": "This page does not exist.",
+    "toTop": "Back to top"
   },
   "nav": {
     "start": "Home",
@@ -88,8 +89,14 @@
     }
   },
   "legal": {
-    "imprint": { "title": "Legal notice", "slug": "legal-notice" },
-    "privacy": { "title": "Privacy policy", "slug": "privacy-policy" },
+    "imprint": {
+      "title": "Legal notice",
+      "slug": "legal-notice"
+    },
+    "privacy": {
+      "title": "Privacy policy",
+      "slug": "privacy-policy"
+    },
     "placeholder": "The reviewed text will follow after approval."
   }
 }

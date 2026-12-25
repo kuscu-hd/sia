@@ -498,3 +498,131 @@ figure { margin: 0; }
 .legal__content h3 { font-size: 20px; margin: 28px 0 8px; }
 .back-link { display: inline-block; margin-bottom: 28px; font-weight: 600; }
 .link-list { display: grid; gap: 10px; margin-top: 24px; font-weight: 600; }
+
+/* ==========================================================================
+   Bewegung & Effekte (angelehnt an die Referenz)
+   – alles nur mit JS aktiv (.js) und nie bei "Bewegung reduzieren"
+   ========================================================================== */
+
+/* ---------- Hero-Einstieg (reines CSS, endet immer sichtbar) ---------- */
+@keyframes sia-up   { from { opacity: 0; transform: translateY(36px); } to { opacity: 1; transform: none; } }
+@keyframes sia-fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes sia-zoom { from { transform: scale(1.14); } to { transform: scale(1); } }
+.anim-up   { animation: sia-up 1s var(--ease) both; }
+.anim-fade { animation: sia-fade 1.2s var(--ease) both; }
+.anim-d1 { animation-delay: .25s; } .anim-d2 { animation-delay: .45s; } .anim-d3 { animation-delay: .65s; } .anim-d4 { animation-delay: 1s; }
+.hero__media { animation: sia-zoom 2.4s cubic-bezier(.16,.8,.24,1) both; will-change: transform; }
+.hero__img { will-change: transform; }
+
+/* Scroll-Hinweis (Maus-Symbol) */
+.hero__scroll {
+  position: absolute; left: 50%; bottom: 28px; translate: -50% 0;
+  width: 26px; height: 42px; border: 2px solid rgba(255,255,255,.7); border-radius: 14px;
+}
+.hero__scroll span {
+  position: absolute; left: 50%; top: 8px; width: 4px; height: 8px; margin-left: -2px;
+  border-radius: 2px; background: var(--c-beige);
+  animation: sia-scroll 1.8s ease-in-out infinite;
+}
+@keyframes sia-scroll { 0% { opacity: 0; transform: translateY(0); } 30% { opacity: 1; } 100% { opacity: 0; transform: translateY(14px); } }
+@media (max-width: 700px) { .hero__scroll { display: none; } }
+
+/* ---------- Überschriften: Wort für Wort aus einer Maske ---------- */
+.split-word { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: .08em; margin-bottom: -.08em; }
+.split-word > span { display: inline-block; }
+.js [data-split].is-ready .split-word > span { transform: translateY(105%); transition: transform .9s var(--ease); transition-delay: var(--d, 0s); }
+.js [data-split].is-in .split-word > span { transform: none; }
+.js [data-split].is-ready::before { transform: scaleX(0); transform-origin: left; transition: transform .8s var(--ease); }
+.js [data-split].is-in::before { transform: scaleX(1); }
+
+/* ---------- Einblenden beim Scrollen ---------- */
+.js [data-reveal] {
+  opacity: 0; transform: translateY(40px);
+  transition: opacity .9s var(--ease), transform .9s var(--ease);
+  transition-delay: var(--d, 0s);
+}
+.js [data-reveal].is-in { opacity: 1; transform: none; }
+
+/* ---------- Bild-Vorhang ---------- */
+.js [data-curtain] { position: relative; }
+.js [data-curtain]::after {
+  content: ""; position: absolute; inset: 0; z-index: 2; background: var(--c-sand);
+  transform-origin: right; transition: transform 1.1s cubic-bezier(.77,0,.18,1); transition-delay: calc(var(--d, 0s) + .2s);
+}
+.js [data-curtain] img { transform: scale(1.25); transition: transform 1.6s var(--ease); transition-delay: calc(var(--d, 0s) + .2s); }
+.js .is-in [data-curtain]::after { transform: scaleX(0); }
+.js .is-in [data-curtain] img { transform: scale(1); }
+.js .service-card.is-in:hover [data-curtain] img { transform: scale(1.06); transition-delay: 0s; transition-duration: .8s; }
+
+/* ---------- Großer Hintergrund-Schriftzug ---------- */
+.section { overflow: hidden; }
+.section-deco {
+  position: absolute; top: 28px; left: -1vw; z-index: 0; pointer-events: none; user-select: none;
+  font-family: var(--f-head); font-weight: 700; font-size: clamp(90px, 16vw, 240px); line-height: .8;
+  text-transform: uppercase; white-space: nowrap; letter-spacing: .02em;
+  color: transparent; -webkit-text-stroke: 1px rgba(164, 148, 121, .28);
+  transform: translateX(var(--drift, 0px)); will-change: transform;
+}
+.section-deco--right { left: auto; right: -1vw; }
+@media (max-width: 700px) { .section-deco { font-size: 84px; top: 16px; } }
+
+/* ---------- Buttons: Farbwelle ---------- */
+.btn { position: relative; overflow: hidden; isolation: isolate; }
+.btn::before {
+  content: ""; position: absolute; inset: 0; z-index: -1;
+  background: var(--sweep, var(--c-white));
+  transform: scaleY(0); transform-origin: bottom; transition: transform .45s var(--ease);
+}
+.btn:hover::before, .btn:focus-visible::before { transform: scaleY(1); }
+.btn--primary { --sweep: var(--c-white); }
+.btn--primary:hover { background: var(--c-beige); }
+.btn--ghost { --sweep: var(--c-white); }
+.btn--ghost:hover { background: transparent; }
+.btn--light { --sweep: var(--c-anthracite); }
+.btn--light:hover { background: var(--c-olive); }
+.btn--light-outline { --sweep: var(--c-olive); }
+.btn--light-outline:hover { background: transparent; }
+
+/* ---------- Karten: Anheben, Linie, Nummer ---------- */
+.service-card, .ask-card { transition: transform .5s var(--ease), box-shadow .5s var(--ease), opacity .9s var(--ease); }
+.service-card.is-in:hover, .ask-card.is-in:hover { transform: translateY(-6px); box-shadow: 0 24px 48px rgba(41, 43, 41, .10); }
+.service-card__body::after {
+  content: ""; position: absolute; left: 28px; right: 28px; bottom: 0; height: 3px; background: var(--c-olive);
+  transform: scaleX(0); transform-origin: left; transition: transform .6s var(--ease);
+}
+.service-card:hover .service-card__body::after { transform: scaleX(1); }
+.service-card__num, .ask-card__num { transition: color .4s var(--ease), transform .4s var(--ease); display: inline-block; }
+.service-card:hover .service-card__num, .ask-card:hover .ask-card__num { color: var(--c-olive); transform: translateX(6px); }
+
+/* ---------- Header: aus-/einblenden ---------- */
+.js .site-header { transition: transform .4s var(--ease), box-shadow .25s var(--ease); }
+.js .site-header.is-hidden { transform: translateY(-100%); }
+
+/* ---------- Nach-oben-Button mit Fortschrittsring ---------- */
+.to-top {
+  position: fixed; right: 24px; bottom: 24px; z-index: 40;
+  display: grid; place-items: center; width: 52px; height: 52px;
+  background: var(--c-white); color: var(--c-anthracite); border-radius: 50%;
+  box-shadow: 0 8px 24px rgba(41, 43, 41, .15);
+  opacity: 0; visibility: hidden; transform: translateY(16px);
+  transition: opacity .3s var(--ease), transform .3s var(--ease), visibility .3s;
+}
+.to-top.is-visible { opacity: 1; visibility: visible; transform: none; }
+.to-top:hover { color: var(--c-olive); }
+.to-top__ring { position: absolute; inset: 0; width: 100%; height: 100%; transform: rotate(-90deg); }
+.to-top__ring circle { fill: none; stroke: var(--c-line); stroke-width: 2; }
+.to-top__ring .to-top__progress { stroke: var(--c-olive); stroke-dasharray: 150.8; stroke-dashoffset: var(--progress, 150.8); }
+.to-top__arrow { width: 20px; height: 20px; }
+html:not(.js) .to-top { opacity: 1; visibility: visible; transform: none; }
+
+/* ---------- Bewegung reduzieren: alles statisch ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .anim-up, .anim-fade, .hero__media, .hero__scroll span { animation: none !important; }
+  .js [data-reveal], .js [data-split].is-ready .split-word > span, .js [data-curtain] img { opacity: 1 !important; transform: none !important; }
+  .js [data-curtain]::after { display: none; }
+  .js [data-split].is-ready::before { transform: none !important; }
+  .section-deco { transform: none !important; }
+  .service-card.is-in:hover, .ask-card.is-in:hover { transform: none; }
+}
+/* nach dem Einblenden: schnelle Hover-Übergänge ohne Verzögerung */
+.js .service-card.is-done, .js .ask-card.is-done { transition: transform .5s var(--ease), box-shadow .5s var(--ease); transition-delay: 0s; }

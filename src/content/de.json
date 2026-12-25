@@ -23,7 +23,8 @@
     "email": "E-Mail",
     "back": "Zur Startseite",
     "notFoundTitle": "Seite nicht gefunden",
-    "notFoundText": "Diese Seite gibt es nicht."
+    "notFoundText": "Diese Seite gibt es nicht.",
+    "toTop": "Nach oben"
   },
   "nav": {
     "start": "Startseite",
@@ -87,8 +88,14 @@
     }
   },
   "legal": {
-    "imprint": { "title": "Impressum", "slug": "impressum" },
-    "privacy": { "title": "Datenschutz", "slug": "datenschutz" },
+    "imprint": {
+      "title": "Impressum",
+      "slug": "impressum"
+    },
+    "privacy": {
+      "title": "Datenschutz",
+      "slug": "datenschutz"
+    },
     "placeholder": "Der geprüfte Text folgt nach Freigabe."
   }
 }
