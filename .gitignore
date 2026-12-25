@@ -1,0 +1,10 @@
+# Interne Unterlagen – NIEMALS ins (öffentliche) Repository
+SIA_Navid_Gestaltungsbriefing_*/
+intern/
+**/projekt_nur_intern/
+*kalmsweg*
+
+# System / Werkzeuge
+.DS_Store
+node_modules/
+.netlify/

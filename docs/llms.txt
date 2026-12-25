@@ -1,0 +1,19 @@
+# SIA Vermögensverwaltungs GmbH
+
+> Wir kaufen Immobilien, entwickeln sie weiter und vermieten sie selbst. SIA Vermögensverwaltungs GmbH ist ein Immobilienunternehmen aus Bremen. Wir bauen einen eigenen Immobilienbestand auf, vor allem mit Gewerbeimmobilien. Ergänzend kommen Wohnimmobilien infrage. Immobilien anderer Eigentümer verwalten wir nicht.
+
+## Was wir machen
+- Immobilienankauf: Wir suchen Grundstücke und Gebäude. Auch Objekte, die umgebaut oder anders genutzt werden müssen, schauen wir uns an.
+- Projektentwicklung: Bei unseren Projekten prüfen wir, welche Nutzung zum Gebäude und zum Standort passt, und planen die nächsten Schritte.
+- Vermietung: Sie suchen Gewerberäume? Wir nehmen Ihre Anfrage gerne entgegen. Konkrete freie Flächen bieten wir hier noch nicht an.
+
+## Geschäftsführung
+Süleyman Mol und Ismail Inal sind die Geschäftsführer von SIA Vermögensverwaltungs GmbH. Beide kommen aus der Gastronomie.
+
+## Kontakt
+SIA Vermögensverwaltungs GmbH, Wilseder Berg Straße 7, 28329 Bremen
+
+## Seiten
+- [Deutsch](https://kuscu-hd.github.io/sia/)
+- [Türkçe](https://kuscu-hd.github.io/sia/tr/)
+- [English](https://kuscu-hd.github.io/sia/en/)

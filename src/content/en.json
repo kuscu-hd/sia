@@ -1,0 +1,95 @@
+{
+  "_hinweis": "Englische Fassung: Übersetzung der freigegebenen DE-Texte, noch NICHT von Ilker/SIA freigegeben.",
+  "lang": "en",
+  "locale": "en_GB",
+  "label": "EN",
+  "name": "English",
+  "path": "en/",
+  "approved": false,
+  "meta": {
+    "title": "SIA Vermögensverwaltungs GmbH – Real estate in Bremen",
+    "description": "SIA Vermögensverwaltungs GmbH from Bremen: we buy properties, develop them further and let them ourselves – mainly commercial real estate."
+  },
+  "ui": {
+    "skip": "Skip to content",
+    "menuOpen": "Open menu",
+    "menuClose": "Close menu",
+    "mainNav": "Main navigation",
+    "langNav": "Choose language",
+    "footerNav": "Legal",
+    "preview": "Preview · not approved · do not publish",
+    "pending": "[folgt]",
+    "phone": "Phone",
+    "whatsapp": "WhatsApp",
+    "email": "Email",
+    "back": "Back to home",
+    "notFoundTitle": "Page not found",
+    "notFoundText": "This page does not exist."
+  },
+  "nav": {
+    "start": "Home",
+    "company": "Company",
+    "projects": "Properties & Projects",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Real estate in Bremen",
+    "text": "We buy properties, develop them further and let them ourselves.",
+    "ctaSell": "Offer a property",
+    "ctaRent": "Enquire about commercial space",
+    "alt": "Dark commercial building with a glass façade and a paved forecourt.",
+    "note": "AI-generated example image, not a SIA property."
+  },
+  "company": {
+    "title": "Company",
+    "text": "SIA Vermögensverwaltungs GmbH is a real estate company based in Bremen. We are building our own property portfolio, mainly with commercial real estate. Residential properties are also an option. We do not manage properties owned by others."
+  },
+  "services": {
+    "title": "What we do",
+    "note": "AI-generated example image, not a SIA property.",
+    "items": [
+      {
+        "image": "ankauf",
+        "title": "Property acquisition",
+        "text": "We are looking for land and buildings. We also consider properties that need to be converted or put to a different use.",
+        "alt": "Angled view of a brick and glass façade"
+      },
+      {
+        "image": "entwicklung",
+        "title": "Project development",
+        "text": "For our projects, we examine which use suits the building and the location, and plan the next steps.",
+        "alt": "Empty commercial hall with steel beams and large windows"
+      },
+      {
+        "image": "vermietung",
+        "title": "Letting",
+        "text": "Looking for commercial premises? We are happy to receive your enquiry. We do not yet offer specific vacant spaces here.",
+        "alt": "Empty commercial space with large windows"
+      }
+    ]
+  },
+  "people": {
+    "title": "The people behind SIA",
+    "text": "Süleyman Mol and Ismail Inal are the managing directors of SIA Vermögensverwaltungs GmbH. Both come from the hospitality industry.",
+    "jobTitle": "Managing Director"
+  },
+  "contact": {
+    "title": "Contact",
+    "sell": {
+      "title": "Offer a property",
+      "text": "Would you like to sell? We buy for our own portfolio. Write to us about the property: what it is, where it is located and how large it is. Feel free to include your price expectations."
+    },
+    "rent": {
+      "title": "Enquire about commercial space",
+      "text": "Tell us what you need the space for, how large it should be and from when."
+    },
+    "general": {
+      "title": "Business enquiries and contact"
+    }
+  },
+  "legal": {
+    "imprint": { "title": "Legal notice", "slug": "legal-notice" },
+    "privacy": { "title": "Privacy policy", "slug": "privacy-policy" },
+    "placeholder": "The reviewed text will follow after approval."
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "lang": "tr",
+  "locale": "tr_TR",
+  "label": "TR",
+  "name": "Türkçe",
+  "path": "tr/",
+  "approved": true,
+  "meta": {
+    "title": "SIA Vermögensverwaltungs GmbH – Bremen’de gayrimenkul",
+    "description": "SIA Vermögensverwaltungs GmbH, Bremen: Gayrimenkul satın alıyor, geliştiriyor ve kendimiz kiraya veriyoruz. Önceliğimiz ticari gayrimenkuller."
+  },
+  "ui": {
+    "skip": "İçeriğe geç",
+    "menuOpen": "Menüyü aç",
+    "menuClose": "Menüyü kapat",
+    "mainNav": "Ana menü",
+    "langNav": "Dil seçin",
+    "footerNav": "Yasal",
+    "preview": "Önizleme · onaylanmadı · yayınlamayın",
+    "pending": "[folgt]",
+    "phone": "Telefon",
+    "whatsapp": "WhatsApp",
+    "email": "E-posta",
+    "back": "Ana sayfaya dön",
+    "notFoundTitle": "Sayfa bulunamadı",
+    "notFoundText": "Bu sayfa mevcut değil."
+  },
+  "nav": {
+    "start": "Ana Sayfa",
+    "company": "Hakkımızda",
+    "projects": "Gayrimenkul ve Projeler",
+    "contact": "İletişim"
+  },
+  "hero": {
+    "title": "Bremen’de gayrimenkul",
+    "text": "Gayrimenkul satın alıyor, geliştiriyor ve kendimiz kiraya veriyoruz.",
+    "ctaSell": "Gayrimenkul satmak istiyorum",
+    "ctaRent": "Kiralık iş yeri arıyorum",
+    "alt": "Cam cepheli ticari bina ve taş döşeli ön alan.",
+    "note": "Yapay zekâyla oluşturulmuş örnek görsel; SIA’ya ait bir gayrimenkul değildir."
+  },
+  "company": {
+    "title": "Hakkımızda",
+    "text": "SIA Vermögensverwaltungs GmbH, Bremen merkezli bir gayrimenkul şirketidir. Kendi gayrimenkul portföyümüzü oluşturuyoruz. Önceliğimiz ticari gayrimenkuller. Konutları da değerlendirebiliriz. Başkalarına ait gayrimenkullerin yönetimini üstlenmiyoruz."
+  },
+  "services": {
+    "title": "Neler yapıyoruz?",
+    "note": "Yapay zekâyla oluşturulmuş örnek görsel; SIA’ya ait bir gayrimenkul değildir.",
+    "items": [
+      {
+        "image": "ankauf",
+        "title": "Gayrimenkul alımı",
+        "text": "Arsa ve bina arıyoruz. Tadilat veya kullanım değişikliği gerektiren gayrimenkulleri de değerlendiriyoruz.",
+        "alt": "Tuğla ve cam cephe"
+      },
+      {
+        "image": "entwicklung",
+        "title": "Proje geliştirme",
+        "text": "Projelerimizde bina ve konuma uygun kullanım seçeneklerini inceliyor, sonraki adımları planlıyoruz.",
+        "alt": "Çelik kirişli, geniş pencereli boş ticari alan"
+      },
+      {
+        "image": "vermietung",
+        "title": "Kiralama",
+        "text": "Kiralık iş yeri mi arıyorsunuz? Talebinizi bize iletebilirsiniz. Şu an sitemizde kiralık iş yeri ilanı bulunmuyor.",
+        "alt": "Büyük pencereli boş iş yeri"
+      }
+    ]
+  },
+  "people": {
+    "title": "Ekibimiz",
+    "text": "Süleyman Mol ve Ismail Inal, SIA Vermögensverwaltungs GmbH şirketinin müdürleridir (Geschäftsführer). İkisi de yeme içme sektöründen geliyor.",
+    "jobTitle": "Müdür (Geschäftsführer)"
+  },
+  "contact": {
+    "title": "İletişim",
+    "sell": {
+      "title": "Gayrimenkul satmak istiyorum",
+      "text": "Gayrimenkulünüzü satmak mı istiyorsunuz? Kendi portföyümüz için gayrimenkul satın alıyoruz. Mülkün türünü, konumunu ve büyüklüğünü bize yazın. Aklınızda bir fiyat varsa onu da belirtebilirsiniz."
+    },
+    "rent": {
+      "title": "Kiralık iş yeri arıyorum",
+      "text": "Aradığınız alanı ne amaçla kullanacağınızı, kaç metrekareye ihtiyacınız olduğunu ve ne zamandan itibaren kiralamak istediğinizi bize yazın."
+    },
+    "general": {
+      "title": "İş birliği ve iletişim"
+    }
+  },
+  "legal": {
+    "imprint": { "title": "Yasal Bilgiler", "slug": "yasal-bilgiler" },
+    "privacy": { "title": "Gizlilik Politikası", "slug": "gizlilik-politikasi" },
+    "placeholder": "Onaylanmış metin daha sonra eklenecektir."
+  }
+}

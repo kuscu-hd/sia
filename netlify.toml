@@ -1,0 +1,8 @@
+# Netlify: baut die Seite aus src/ und veröffentlicht docs/.
+# Für den Livegang im Netlify-Dashboard setzen: SITE_URL=https://sia-bremen.de/  INDEXABLE=true  PREVIEW=false
+[build]
+  command = "node build/build.mjs"
+  publish = "docs"
+
+[build.environment]
+  NODE_VERSION = "20"

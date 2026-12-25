@@ -1,0 +1,94 @@
+{
+  "lang": "de",
+  "locale": "de_DE",
+  "label": "DE",
+  "name": "Deutsch",
+  "path": "",
+  "approved": true,
+  "meta": {
+    "title": "SIA Vermögensverwaltungs GmbH – Immobilien in Bremen",
+    "description": "SIA Vermögensverwaltungs GmbH aus Bremen: Wir kaufen Immobilien, entwickeln sie weiter und vermieten sie selbst – vor allem Gewerbeimmobilien."
+  },
+  "ui": {
+    "skip": "Zum Inhalt springen",
+    "menuOpen": "Menü öffnen",
+    "menuClose": "Menü schließen",
+    "mainNav": "Hauptnavigation",
+    "langNav": "Sprache wählen",
+    "footerNav": "Rechtliches",
+    "preview": "Vorschau · nicht freigegeben · nicht veröffentlichen",
+    "pending": "[folgt]",
+    "phone": "Telefon",
+    "whatsapp": "WhatsApp",
+    "email": "E-Mail",
+    "back": "Zur Startseite",
+    "notFoundTitle": "Seite nicht gefunden",
+    "notFoundText": "Diese Seite gibt es nicht."
+  },
+  "nav": {
+    "start": "Startseite",
+    "company": "Unternehmen",
+    "projects": "Immobilien & Projekte",
+    "contact": "Kontakt"
+  },
+  "hero": {
+    "title": "Immobilien in Bremen",
+    "text": "Wir kaufen Immobilien, entwickeln sie weiter und vermieten sie selbst.",
+    "ctaSell": "Immobilie anbieten",
+    "ctaRent": "Gewerbefläche anfragen",
+    "alt": "Dunkles Gewerbegebäude mit Glasfassade und gepflastertem Vorplatz.",
+    "note": "KI-Beispielmotiv, kein SIA-Objekt."
+  },
+  "company": {
+    "title": "Unternehmen",
+    "text": "SIA Vermögensverwaltungs GmbH ist ein Immobilienunternehmen aus Bremen. Wir bauen einen eigenen Immobilienbestand auf, vor allem mit Gewerbeimmobilien. Ergänzend kommen Wohnimmobilien infrage. Immobilien anderer Eigentümer verwalten wir nicht."
+  },
+  "services": {
+    "title": "Was wir machen",
+    "note": "KI-Beispielmotiv, kein SIA-Objekt.",
+    "items": [
+      {
+        "image": "ankauf",
+        "title": "Immobilienankauf",
+        "text": "Wir suchen Grundstücke und Gebäude. Auch Objekte, die umgebaut oder anders genutzt werden müssen, schauen wir uns an.",
+        "alt": "Schrägansicht einer Fassade aus Klinker und Glas"
+      },
+      {
+        "image": "entwicklung",
+        "title": "Projektentwicklung",
+        "text": "Bei unseren Projekten prüfen wir, welche Nutzung zum Gebäude und zum Standort passt, und planen die nächsten Schritte.",
+        "alt": "Leere Gewerbehalle mit Stahlträgern und großen Fenstern"
+      },
+      {
+        "image": "vermietung",
+        "title": "Vermietung",
+        "text": "Sie suchen Gewerberäume? Wir nehmen Ihre Anfrage gerne entgegen. Konkrete freie Flächen bieten wir hier noch nicht an.",
+        "alt": "Leere Gewerbefläche mit großen Fenstern"
+      }
+    ]
+  },
+  "people": {
+    "title": "Die Menschen hinter SIA",
+    "text": "Süleyman Mol und Ismail Inal sind die Geschäftsführer von SIA Vermögensverwaltungs GmbH. Beide kommen aus der Gastronomie.",
+    "jobTitle": "Geschäftsführer"
+  },
+  "contact": {
+    "title": "Kontakt",
+    "sell": {
+      "title": "Immobilie anbieten",
+      "text": "Sie möchten verkaufen? Wir kaufen für unseren eigenen Bestand. Schreiben Sie uns, um welche Immobilie es geht, wo sie liegt und wie groß sie ist. Gerne auch mit Ihrer Preisvorstellung."
+    },
+    "rent": {
+      "title": "Gewerbefläche anfragen",
+      "text": "Teilen Sie uns mit, wofür Sie die Fläche benötigen, wie groß sie sein soll und ab wann."
+    },
+    "general": {
+      "title": "Geschäftliche Anfragen und Kontakt"
+    }
+  },
+  "legal": {
+    "imprint": { "title": "Impressum", "slug": "impressum" },
+    "privacy": { "title": "Datenschutz", "slug": "datenschutz" },
+    "placeholder": "Der geprüfte Text folgt nach Freigabe."
+  }
+}

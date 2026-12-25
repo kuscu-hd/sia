@@ -1,0 +1,25 @@
+{
+  "_hinweis": "Zentrale Einstellungen. Nach jeder Änderung: node build/build.mjs",
+  "siteUrl": "https://kuscu-hd.github.io/sia/",
+  "indexable": false,
+  "preview": true,
+  "showProjects": false,
+  "languages": ["de", "tr", "en"],
+  "defaultLanguage": "de",
+  "company": {
+    "name": "SIA",
+    "legalName": "SIA Vermögensverwaltungs GmbH",
+    "street": "Wilseder Berg Straße 7",
+    "postalCode": "28329",
+    "city": "Bremen",
+    "country": "DE",
+    "managingDirectors": ["Süleyman Mol", "Ismail Inal"]
+  },
+  "contact": {
+    "_hinweis": "Leer lassen, bis freigegeben. Telefon im Format +49..., WhatsApp nur Ziffern inkl. Ländervorwahl (z. B. 49171...).",
+    "phone": "",
+    "phoneDisplay": "",
+    "whatsapp": "",
+    "email": ""
+  }
+}
